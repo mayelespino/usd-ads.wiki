@@ -90,7 +90,7 @@ This is using pre-calculated tables like table A.1 in the appendix of the book
 ## THE CUMULATIVE DISTRIBUTION FUNCTION
 ## USING F(X) TO COMPUTE PROBABILITIES
 ## OBTAINING f(x) from F(x)
-## PERCENTAILS OF ACONTINUOS DISTRIBUTION
+## PERCENTILES OF A CONTINUOUS DISTRIBUTION
 ## EXPECTED VALUES
 - https://youtu.be/9Vdh7z0rCZ4
 
@@ -164,4 +164,6 @@ This is using pre-calculated tables like table A.1 in the appendix of the book
 - http://www.zstatistics.com/videos
 - https://youtu.be/by6mlLRg-fM
 - https://www.openintro.org/book/stat/
+- https://youtu.be/uAxyI_XfqXk
+
 
