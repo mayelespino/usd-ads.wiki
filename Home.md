@@ -1,6 +1,8 @@
-Welcome to the usd-ads wiki!
+# Welcome!
 
-Please find on the right hand side menu, titled "Pages", a list of my notes.
+Please find on the right hand side menu, titled "Pages", a list of my notes. >--->
+
 
 Cheers,
+
 --Mayel ><>
