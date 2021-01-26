@@ -18,8 +18,14 @@
 - https://youtu.be/YXLVjCKVP7U
 
 ## PARAMETER OF A PROBABILITY DISTRIBUTION 
-- From book: Because the PMF depends on a particular value of alpha (variable) we often write p(x;alpha)
+- From book: Because the PMF depends on a particular value of alpha (variable) we often write p(x;alpha), then each choice of alpha means a different pmf. 
+
+**note:** see definition on page 103 of text book. Is this important???
+
 - https://youtu.be/F9zcK1LACwM
+
+**note:** video may not be related after all.
+
 
 ## THE CUMULATIVE DISTRIBUTION FUNCTION
 - https://youtu.be/FhZdVPX1rf0
