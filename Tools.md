@@ -1,2 +1,5 @@
-# A very good binomial probability calculator online
+# Great online statistics calculator
+- http://statisticshelper.com/category/calculators
+
+## For example this is the binomial probability calculator
 - http://statisticshelper.com/binomial-probability-calculator#answer
