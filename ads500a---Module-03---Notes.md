@@ -79,6 +79,7 @@
 ----
 # Notes and tools
 - http://onlinestatbook.com
+- https://www.mathtutordvd.com
 - https://rstudio-pubs-static.s3.amazonaws.com/209289_9f9ba331cccc4e8f8aabdb9273cc76af.html
 - https://www.econometrics-with-r.org/2-1-random-variables-and-probability-distributions.html
 - [using R](https://bookdown.org/speegled/foundations-of-statistics/RData.html)
