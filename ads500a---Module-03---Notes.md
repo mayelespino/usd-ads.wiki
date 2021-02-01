@@ -37,6 +37,7 @@
 ### Bivariate normal distribution
 - [Bivariate normal distribution definition](https://youtu.be/2xHeg6n89tU)
 - [Bivariate normal distribution matrix approach](https://youtu.be/gR3XMv4WkR8)
+- [Summary and Bivariate Statistics in R - Richard Blissett](http://rstudio-pubs-static.s3.amazonaws.com/306045_58f9f36e97824e4389c0c2877bd41605.html)
 
 ### Generalization of univariate
 - [Multivariate Normal Distribution | Probabilities](https://youtu.be/fm5TVg0wTB0)
