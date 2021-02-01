@@ -50,6 +50,7 @@
 ### central limit theorem
 - [Central limit theorem | Inferential statistics | Probability and Statistics | Khan Academy](https://youtu.be/JNm3M9cqWyc)
 - [02 - What is the Central Limit Theorem in Statistics? - Part 1](https://youtu.be/IiV6blF1crE)
+- [Mastering Statistics - Volume 3 (Complete):Central Limit Theorem & Confidence Intervals](https://youtu.be/qQnqWvwGe5c)
 
 
 ---
@@ -57,32 +58,32 @@
 # Chapter 6
 
 ## 6.1 Some general concepts of point estimation 
+- [Statistics 101: Point Estimators](https://youtu.be/4v41z3HwLaM)
+- [Point Estimate for a Mean and Confidence Interval](https://youtu.be/6BjHV3KLqdU)
 
 ### Unbiased estimators
-
 ### Estimators with minimum variance
+- [Biased and unbiased estimators from sampling distributions examples](https://youtu.be/PK8aeeVx3io)
+- [M.V.U.E. minimum variance, unbiased esfimators](https://youtu.be/Q7cogjehUt0)
 
 ### Reporting a point estimate: the standard error
+- [Confidence intervals and margin of error | AP Statistics | Khan Academy](https://youtu.be/hlM7zdf7zwU)
+- [Statistics - 8.3, Find point estimate, standard error, and margin of error](https://youtu.be/US0XQtR1r30)
+- [Statistics 101: Sample Proportions](https://youtu.be/B3AyiTbOgYk)
 
 ## 6.2 Methods of point estimation
 
 ### The method of moments
+- [1. Method Of Moments: Basics](https://youtu.be/I2ZfKIHMb2o)
+- [2. Method Of Moments Example: Mean and Variance](https://youtu.be/GwDzZuwTsxM)
+- [Method of Moments Estimation](https://youtu.be/4GlC8I8xLnk)
+- [Method of Moments and Generalised Method of Moments Estimation - part 1](https://youtu.be/pIIEmUEnjhY)
+
 
 ### Maximum likelihood estimation
+- [1. Maximum Likelihood Estimation Basics](https://youtu.be/93fPFOf547Q)
 
 ### Estimating functions of parameters
 
 ### Large sample behavior of maximum likelihood estimation
 
-
-
-----
-# Notes and tools
-- http://onlinestatbook.com
-- https://www.mathtutordvd.com
-- https://rstudio-pubs-static.s3.amazonaws.com/209289_9f9ba331cccc4e8f8aabdb9273cc76af.html
-- https://www.econometrics-with-r.org/2-1-random-variables-and-probability-distributions.html
-- [using R](https://bookdown.org/speegled/foundations-of-statistics/RData.html)
-- [intro to R studio](https://sites.calvin.edu/scofield/courses/w80/I15/cal/classIntro2R.pdf)
-- [joint function in R](https://www.rdocumentation.org/packages/discreteRV/versions/1.2.2/topics/joint)
-- [contingency tables in R](https://www.datacamp.com/community/tutorials/contingency-tables-r)
