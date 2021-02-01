@@ -78,6 +78,7 @@
 - [2. Method Of Moments Example: Mean and Variance](https://youtu.be/GwDzZuwTsxM)
 - [Method of Moments Estimation](https://youtu.be/4GlC8I8xLnk)
 - [Method of Moments and Generalised Method of Moments Estimation - part 1](https://youtu.be/pIIEmUEnjhY)
+- [What are "moments" in statistics? An intuitive video!](https://youtu.be/ISaVvSO_3Sg)
 
 
 ### Maximum likelihood estimation
