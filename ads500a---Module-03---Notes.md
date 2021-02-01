@@ -85,6 +85,8 @@
 - [1. Maximum Likelihood Estimation Basics](https://youtu.be/93fPFOf547Q)
 
 ### Estimating functions of parameters
+- [Point estimates and Population parameters](https://youtu.be/2lnzBLXZ-K0) ???
+- [6.1.4. Introduction to Estimating Parameters of a Single Population](https://youtu.be/_k2ZLOqfSmE) ???
 
 ### Large sample behavior of maximum likelihood estimation
 
