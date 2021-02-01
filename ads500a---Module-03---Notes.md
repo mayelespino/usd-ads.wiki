@@ -93,3 +93,4 @@
 - [Maximum Likelihood estimation - an introduction part 1](https://youtu.be/I_dhPETvll8)
 - [Maximum Likelihood estimation - an introduction part 2](https://youtu.be/Z582V53dfr8)
 - [Maximum Likelihood estimation - an introduction part 3](https://youtu.be/jpHreXjtw1Q)
+- [Maximum Likelihood estimation of Logit and Probit](https://youtu.be/WflqTUOvdik)
