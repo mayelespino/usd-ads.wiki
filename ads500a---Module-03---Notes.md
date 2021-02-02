@@ -52,8 +52,8 @@
 - [Central limit theorem | Inferential statistics | Probability and Statistics | Khan Academy](https://youtu.be/JNm3M9cqWyc)
 - [02 - What is the Central Limit Theorem in Statistics? - Part 1](https://youtu.be/IiV6blF1crE)
 - [Mastering Statistics - Volume 3 (Complete):Central Limit Theorem & Confidence Intervals](https://youtu.be/qQnqWvwGe5c)
-
-
+- [CLT using R](https://rpubs.com/ranjeetapegu/Central-Limit-Theorem)
+- [Central Limit Theorem: Definition and Examples in Easy Steps](https://www.statisticshowto.com/probability-and-statistics/normal-distributions/central-limit-theorem-definition-examples/)
 ---
 
 # Chapter 6
