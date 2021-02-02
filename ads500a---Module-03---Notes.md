@@ -13,7 +13,7 @@
 ### Two continuous random variables - two continuous random variables
 - joint probability density function
   - [Joint probability density function - youtube](https://youtu.be/6JytF-KgISc)
-  - 
+  - [Working with Joint Probability Tables in R](https://rstudio-pubs-static.s3.amazonaws.com/209289_9f9ba331cccc4e8f8aabdb9273cc76af.html)
 - marginal probability density functions 
   - [Marginal probability density function](https://youtu.be/hFw_SthpJsw)
 
@@ -95,3 +95,9 @@
 - [Maximum Likelihood estimation - an introduction part 2](https://youtu.be/Z582V53dfr8)
 - [Maximum Likelihood estimation - an introduction part 3](https://youtu.be/jpHreXjtw1Q)
 - [Maximum Likelihood estimation of Logit and Probit](https://youtu.be/WflqTUOvdik)
+
+---
+
+# RStudio links 
+- [jointRV Package](https://cran.r-project.org/web/packages/discreteRV/discreteRV.pdf)
+- [Using R studio for continuous and random variables](https://www.youtube.com/watch?v=_A0HSQm1IAQ)
