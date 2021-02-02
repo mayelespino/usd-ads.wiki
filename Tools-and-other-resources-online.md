@@ -19,3 +19,9 @@
 - [intro to R studio](https://sites.calvin.edu/scofield/courses/w80/I15/cal/classIntro2R.pdf)
 - [joint function in R](https://www.rdocumentation.org/packages/discreteRV/versions/1.2.2/topics/joint)
 - [contingency tables in R](https://www.datacamp.com/community/tutorials/contingency-tables-r)
+
+# Using Excell for statistics
+- [Using Excel for Statistical Data Analysis - Caveats](http://people.umass.edu/evagold/excel.html)
+
+# Writing
+- [Reporting Statistical Results in Your Paper](http://abacus.bates.edu/~ganderso/biology/resources/writing/HTWstats.html)
