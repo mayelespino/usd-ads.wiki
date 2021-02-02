@@ -108,6 +108,7 @@
 - [MAT5890-4-07-1: 7.7 Generalized additive models - Concepts](https://youtu.be/gxPvP1B4iEU)
 - [What are GAMs](https://youtu.be/f9Rj6SHPHUU)
 - [Introduction to Generalized Additive Models with R and mgcv](https://youtu.be/sgw4cu8hrZM)
+- [Unit #7 Lesson 6: Introduction to generalized additive models](https://youtu.be/8-iVcbicEA0)
 
 ---
 
