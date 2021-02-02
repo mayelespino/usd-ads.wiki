@@ -22,8 +22,10 @@
 - [Independent Random Variables](https://youtu.be/1QqA7vGg54g)
 - [Joint Probability Distribution # 2 | Conditional Probability Distribution, Independence](https://youtu.be/pGrZl6KbeBg)
 
-### Basic statistics tutorial 24 Bivariate frequency tables
+### Other notes
 - [Basic statistics tutorial 24 Bivariate frequency tables](https://youtu.be/nQljqbi0_u8)
+- [01 - Estimating Population Proportions, Part 1 - Learn Confidence Intervals in Statistics](https://youtu.be/e6HsIWQJjdM)
+
 ### Conditional distributions
 - conditional probability density function of Y given X=x
   - [Conditional probability density function](https://youtu.be/tqrtBbNzlz8)
