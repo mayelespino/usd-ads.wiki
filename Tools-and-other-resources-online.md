@@ -12,6 +12,7 @@
 - https://www.mathtutordvd.com
 
 # R and R studio
+- [R Programming Tutorial - Learn the Basics of Statistical Computing](https://youtu.be/_V8eKsto3Ug)
 - https://rstudio-pubs-static.s3.amazonaws.com/209289_9f9ba331cccc4e8f8aabdb9273cc76af.html
 - https://www.econometrics-with-r.org/2-1-random-variables-and-probability-distributions.html
 - [using R](https://bookdown.org/speegled/foundations-of-statistics/RData.html)
