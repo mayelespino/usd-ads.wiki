@@ -101,6 +101,12 @@
 - [Maximum Likelihood estimation of Logit and Probit](https://youtu.be/WflqTUOvdik)
 
 ---
+# Notes on module 03 assignment
+- [Generalized linear model](https://en.wikipedia.org/wiki/Generalized_linear_model)
+- [Generalized additive model](https://en.wikipedia.org/wiki/Generalized_additive_model)
+- [What are GAMs](https://youtu.be/f9Rj6SHPHUU)
+
+---
 
 # RStudio links 
 - [jointRV Package](https://cran.r-project.org/web/packages/discreteRV/discreteRV.pdf)
