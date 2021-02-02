@@ -102,9 +102,12 @@
 
 ---
 # Notes on module 03 assignment
+
 - [Generalized linear model](https://en.wikipedia.org/wiki/Generalized_linear_model)
 - [Generalized additive model](https://en.wikipedia.org/wiki/Generalized_additive_model)
+- [MAT5890-4-07-1: 7.7 Generalized additive models - Concepts](https://youtu.be/gxPvP1B4iEU)
 - [What are GAMs](https://youtu.be/f9Rj6SHPHUU)
+- [Introduction to Generalized Additive Models with R and mgcv](https://youtu.be/sgw4cu8hrZM)
 
 ---
 
