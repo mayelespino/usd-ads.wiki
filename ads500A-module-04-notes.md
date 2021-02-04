@@ -15,6 +15,12 @@
 - deriving a confidence interval
 - bootstrap confidence intervals
 
+### videos
+- [Interpreting confidence level example | Confidence intervals | AP Statistics | Khan Academy](https://youtu.be/XZAGtQt-lQo)
+- [Confidence Intervals Explained (Calculation & Interpretation)](https://youtu.be/w3tM-PMThXk)
+- [Statistics 101: Confidence Interval Estimation, Sigma Known](https://youtu.be/9GtaIHFuEZU)
+
+
 ## 7.2 Large sample confidence intervals fora a population mean and proportion
 
 ### A large sample interval for "m"
@@ -28,6 +34,10 @@
 ### One-sided  confidence intervals (Confidence bounds)
 
 - formula on page 292
+
+### videos
+- [Determining the Large Sample Confidence Interval for a Population Mean](https://youtu.be/hOpXKXjzMk0)
+- [Confidence Interval for Population Means in Statistics](https://youtu.be/34xF8Xn89Bc)
 
 ## 7.3 Intervals based on a normal population distributions
 
@@ -77,8 +87,29 @@
 
 ## 8.2
 
-## 8.3
+### Z-Tests for Hypotheses about population mean
 
-## 8.4
+### A normal population distribution with known "sigma"
 
-## 8.5
+## 8.3 The one sample t Test
+
+### Beta and sample size determination
+
+### variation in P-values
+
+## 8.4 Tests concerning a Population proportion
+
+### Large sample tests
+
+### Small sample tests
+
+## 8.5 Further aspects of hypothesis testing
+
+### Statistical versus practical significance
+
+### The relationship between confidence intervals and hypothesis testing
+
+### Simultaneous testing of several hypotheses
+
+### The likelihood ration principal
+
