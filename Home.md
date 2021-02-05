@@ -3,8 +3,16 @@
 Please find on the right hand side menu, titled "Pages", a list of my notes. >--->
 
 # USDADS500A
-- [[Module02 | ads500a-mod02-notes ]]
-- [[Module03 | ads500a---Module-03---Notes ]]
+
+## Some great "big picture" tutorials
+- [Teach me STATISTICS in half an hour!](https://youtu.be/kyjlxsLW1Is)
+- [Mathematical Thinking: Crash Course Statistics #2](https://youtu.be/tN9Xl1AcSv8)
+- [How Not to Be Wrong: The Power of Mathematical Thinking - with Jordan Ellenberg](https://youtu.be/kZTKuMBJP7Y)
+
+## Notes
+- [[Module02 | ads500a-module-02-notes ]]
+- [[Module03 | ads500a-module-03-notes ]]
+- [[Module04 | ads500a-module-04-notes ]]
 
 
 - [[Tools and other online resources | tools-and-other-resources-online]]
