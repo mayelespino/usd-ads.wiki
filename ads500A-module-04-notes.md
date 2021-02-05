@@ -43,6 +43,7 @@
 - [Confidence Intervals for One Mean: Determining the Required Sample Size](https://youtu.be/7zcbVaVz_P8)
 - [Calculating a confidence interval for the mean. Large sample.](https://youtu.be/4hiQEjvdEPQ)
 - [Lesson 11 - Estimating Population Means large Samples, Part 1](https://youtu.be/TkQklYBLsM4)
+- [Lesson 12 - Estimating Population Means large Samples, Part 2](https://youtu.be/NIbf0dyTY9I)
 
 ## 7.3 Intervals based on a normal population distributions
 
@@ -62,11 +63,17 @@
 
 ### Intervals based on non-normal population distributions
 
+### Videos
+
+
 ## 7.4 Confidence intervals for the variance and standard deviation of a normal population
 
 - formulas on page 304 and 305
 
 # Test of hypotheses based on single sample
+
+---
+# Chapter 8
 
 ## 8.1 Hypotheses and a test procedures
 
@@ -81,7 +88,7 @@
 - P-Value is the probability of obtaining a value of the test statistic that is contradictory to the null hypotheses (H0)
 - significance level
 
-### Errors ins hypotheses testing
+### Errors in hypotheses testing
 
 - Type I error: rejecting the null hypotheses when its true.
 - Type II error: NOT rejecting the null hypotheses when its false.
@@ -90,9 +97,13 @@
 
 - observed significance level (OSL)
 
-## 8.2
+### Videos
+- [Z Tests for One Mean: Introduction](https://youtu.be/pGv13jvnjKc)
+- [Z Tests for One Mean: The Rejection Region Approach](https://youtu.be/60x86lYtWI4)
+- [Z Tests for One Mean: The p-value](https://youtu.be/m6sGjWz2CPg)
 
-### Z-Tests for Hypotheses about population mean
+
+## 8.2 Z-Tests for Hypotheses about population mean
 
 ### A normal population distribution with known "sigma"
 
