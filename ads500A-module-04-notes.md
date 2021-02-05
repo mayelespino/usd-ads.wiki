@@ -9,6 +9,8 @@
 
 ### other levels of confidence
 
+- T distribution, t numbers??
+
 ### confidence level, precision and sample size
 
 - there is a formula for calculating the size necessary for the confidence interval to have a with of "w" is given on page 282.
@@ -31,13 +33,16 @@
 
 - a confidence interval for a population proportion, formula on page 289
 
-### One-sided  confidence intervals (Confidence bounds)
+### One-sided confidence intervals (Confidence bounds)
 
 - formula on page 292
 
 ### videos
 - [Determining the Large Sample Confidence Interval for a Population Mean](https://youtu.be/hOpXKXjzMk0)
 - [Confidence Interval for Population Means in Statistics](https://youtu.be/34xF8Xn89Bc)
+- [Confidence Intervals for One Mean: Determining the Required Sample Size](https://youtu.be/7zcbVaVz_P8)
+- [Calculating a confidence interval for the mean. Large sample.](https://youtu.be/4hiQEjvdEPQ)
+- [Lesson 11 - Estimating Population Means large Samples, Part 1](https://youtu.be/TkQklYBLsM4)
 
 ## 7.3 Intervals based on a normal population distributions
 
