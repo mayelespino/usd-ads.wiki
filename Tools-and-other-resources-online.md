@@ -25,9 +25,18 @@
 - [joint function in R](https://www.rdocumentation.org/packages/discreteRV/versions/1.2.2/topics/joint)
 - [contingency tables in R](https://www.datacamp.com/community/tutorials/contingency-tables-r)
 
+## How much data can R handle
+- [What is the Maximum size of data that is supported by R-datamining?](https://www.researchgate.net/post/What-is-the-Maximum-size-of-data-that-is-supported-by-R-datamining)
+
 # Using Excell for statistics
 
 - [Using Excel for Statistical Data Analysis - Caveats](http://people.umass.edu/evagold/excel.html)
+
+## How much data can Excell handle
+- [Excel specifications and limits](https://support.microsoft.com/en-us/office/excel-specifications-and-limits-1672b34d-7043-467e-8e27-269d656771c3)
+
+# Tools for statistical analysis of big data
+- [10 Best Data Analytics Tools for Big Data Analysis (2021)](https://www.guru99.com/big-data-analytics-tools.html)
 
 # Writing
 
