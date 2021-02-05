@@ -44,6 +44,7 @@
 - [Calculating a confidence interval for the mean. Large sample.](https://youtu.be/4hiQEjvdEPQ)
 - [Lesson 11 - Estimating Population Means large Samples, Part 1](https://youtu.be/TkQklYBLsM4)
 - [Lesson 12 - Estimating Population Means large Samples, Part 2](https://youtu.be/NIbf0dyTY9I)
+- [Intro to Confidence Intervals for One Mean (Sigma Known)](https://youtu.be/KG921rfbTDw)
 
 ## 7.3 Intervals based on a normal population distributions
 
@@ -64,13 +65,21 @@
 ### Intervals based on non-normal population distributions
 
 ### Videos
-
+- [Introduction to the t Distribution (non-technical)](https://youtu.be/Uv6nGIgZMVw)
+- [t-distribution in Statistics and Probability | Statistics Tutorial #9 | MarinStatsLectures](https://youtu.be/sVkzPI1M7Ms)
+- [T-statistic confidence interval | Inferential statistics | Probability and Statistics | Khan Academy](https://youtu.be/hV4pdjHCKuA)
 
 ## 7.4 Confidence intervals for the variance and standard deviation of a normal population
 
 - formulas on page 304 and 305
 
-# Test of hypotheses based on single sample
+### Test of hypotheses based on single sample
+
+### Videos
+- [26 Tolerance Intervals](https://youtu.be/EFg7zLgiN3I)
+- [023 ENGR390 Engineering Math - Prediction & Tolerance Intervals](https://youtu.be/9VnAxSmECGM)
+- [Statistical Tolerance Limits: Sample Size Determination](https://youtu.be/5_1n5ntGr98)
+- [Understanding Confidence Intervals: Statistics Help](https://youtu.be/tFWsuO9f74o)
 
 ---
 # Chapter 8
