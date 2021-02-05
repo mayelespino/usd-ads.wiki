@@ -80,6 +80,7 @@
 - [023 ENGR390 Engineering Math - Prediction & Tolerance Intervals](https://youtu.be/9VnAxSmECGM)
 - [Statistical Tolerance Limits: Sample Size Determination](https://youtu.be/5_1n5ntGr98)
 - [Understanding Confidence Intervals: Statistics Help](https://youtu.be/tFWsuO9f74o)
+- [Multivariate Statistical Tolerance Regions](https://youtu.be/5AhO1S1IBTI)
 
 ---
 # Chapter 8
