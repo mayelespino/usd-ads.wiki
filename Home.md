@@ -14,9 +14,9 @@ Please find on the right hand side menu, titled "Pages", a list of my notes. >--
 - [[Module03 | ads500a-module-03-notes ]]
 - [[Module04 | ads500a-module-04-notes ]]
 
-
+# Other
 - [[Tools and other online resources | tools-and-other-resources-online]]
-- [[Ideas for final project | Final-project-Ideas]]
+- [[Ideas for Capstone project | capstone-project-Ideas ]]
 
 
 
