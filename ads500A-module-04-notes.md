@@ -21,7 +21,7 @@
 - [Interpreting confidence level example | Confidence intervals | AP Statistics | Khan Academy](https://youtu.be/XZAGtQt-lQo)
 - [Confidence Intervals Explained (Calculation & Interpretation)](https://youtu.be/w3tM-PMThXk)
 - [Statistics 101: Confidence Interval Estimation, Sigma Known](https://youtu.be/9GtaIHFuEZU)
-
+- [Calculating the Confidence interval for a mean using a formula - statistics help](https://youtu.be/s4SRdaTycaw)
 
 ## 7.2 Large sample confidence intervals fora a population mean and proportion
 
