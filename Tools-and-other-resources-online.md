@@ -6,9 +6,11 @@
 
 - http://statisticshelper.com/binomial-probability-calculator#answer
 
-# A combinations calculator
+# A online calculators
 
 - https://www.calculatorsoup.com/calculators/discretemathematics/combinations.php
+- https://mathcracker.com/normal-probability-calculator-sampling-distributions
+
 
 # Statistics Tutorials
 
