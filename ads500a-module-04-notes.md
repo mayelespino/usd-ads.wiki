@@ -139,3 +139,15 @@
 
 ### The likelihood ration principal
 
+---
+
+# Notes from office hours
+- [Office hours video](https://sandiego.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a43c0122-55ab-48a5-a868-acc4009516c3)
+
+## Key topics
+- Interpretation of P values and statistical significance
+- Hypothesis testing
+- Hypothesis type 1 and type 2 errors
+- Confidence interval theory
+- Calculation of confidence intervals
+- Correlations and Coefficients of correlation 
