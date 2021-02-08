@@ -173,7 +173,20 @@ This is using pre-calculated tables like table A.1 in the appendix of the book
 
 ## BEYOND NORMALITY
 
-***
+---
+
+# Key topics mentioned in office hours
+
+- Probability and cumulative density and mass functions
+- Application of probability distribution functions
+- Concept of integral probability function
+- Normal and standard normal distributions
+- Binomial theorem and probabilities table
+- Hypergeometric distribution
+- Probability plot interpretation
+- Laws of probability
+
+---
 # Other good resources
 - http://www.zstatistics.com/videos
 - https://youtu.be/by6mlLRg-fM
