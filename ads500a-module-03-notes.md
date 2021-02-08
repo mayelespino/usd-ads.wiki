@@ -101,6 +101,10 @@
 - [Maximum Likelihood estimation of Logit and Probit](https://youtu.be/WflqTUOvdik)
 
 ---
+# Notes from office hours
+- [Office hours video](https://sandiego.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=71706cdc-0b3a-4336-9b10-acbd005d12a8)
+
+---
 # Notes on module 03 assignment
 
 - [Generalized linear model](https://en.wikipedia.org/wiki/Generalized_linear_model)
