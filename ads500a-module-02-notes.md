@@ -186,6 +186,7 @@ This is using pre-calculated tables like table A.1 in the appendix of the book
 - Probability plot interpretation
 - Laws of probability
 
+- [Office hours video](https://sandiego.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=8aa58dac-58e3-4622-bdeb-acb60064657c)
 ---
 # Other good resources
 - http://www.zstatistics.com/videos
