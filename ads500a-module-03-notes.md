@@ -104,6 +104,17 @@
 # Notes from office hours
 - [Office hours video](https://sandiego.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=71706cdc-0b3a-4336-9b10-acbd005d12a8)
 
+## Key topics
+- Point estimate nomenclature and estimate
+- Unbiased estimators
+- Formula an unbiased estimator
+- Maximum likelihood estimator
+- Correlation and covariance
+- Central limit theorem
+- Distribution of sample mean
+- Table A3 (pages A-6 to A-7)
+- Exploratory data analysis
+
 ---
 # Notes on module 03 assignment
 
