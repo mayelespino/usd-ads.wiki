@@ -175,4 +175,5 @@
 
 - [How to Calculate and Interpret a Correlation (Pearson's r)](https://youtu.be/lVOzlHx_15s)
 - [Calculating correlation coefficient r | AP Statistics | Khan Academy](https://youtu.be/u4ugaNo6v1Q)
+- [Calculating the equation of a regression line | AP Statistics | Khan Academy](https://youtu.be/FGesqq22TCM)
 
