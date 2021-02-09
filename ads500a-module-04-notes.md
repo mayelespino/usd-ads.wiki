@@ -177,7 +177,17 @@
 - [Calculating correlation coefficient r | AP Statistics | Khan Academy](https://youtu.be/u4ugaNo6v1Q)
 - [Calculating the equation of a regression line | AP Statistics | Khan Academy](https://youtu.be/FGesqq22TCM)
 
+---
+
 # R Tutorials
 - [Correlation in RStudio](https://youtu.be/xsL4yLBNyDg)
 - [Correlations and Covariance in R with Example | R Tutorial 4.12 | MarinStatsLectures](https://youtu.be/XaNKst8ODEQ)
 - [How To Perform A Pearson Correlation Test In R](https://youtu.be/2J_ZlxLeuQU)
+
+---
+# Notes on logistic regression
+- [Statistics 101: Logistic Regression, An Introduction](https://youtu.be/zAULhNrnuL4)
+- [Statistics 101: Logistic Regression Probability, Odds, and Odds Ratio](https://youtu.be/ckkiG-SDuV8)
+- [Statistics 101: Logistic Regression, Estimating the Probability](https://youtu.be/gcr3qy0SdGQ)
+- [Statistics 101: Logistic Regression, Logit and Regression Equation](https://youtu.be/NmjT1_nClzg)
+
