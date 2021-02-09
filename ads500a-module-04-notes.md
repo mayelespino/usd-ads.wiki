@@ -177,3 +177,7 @@
 - [Calculating correlation coefficient r | AP Statistics | Khan Academy](https://youtu.be/u4ugaNo6v1Q)
 - [Calculating the equation of a regression line | AP Statistics | Khan Academy](https://youtu.be/FGesqq22TCM)
 
+# R Tutorials
+- [Correlation in RStudio](https://youtu.be/xsL4yLBNyDg)
+- [Correlations and Covariance in R with Example | R Tutorial 4.12 | MarinStatsLectures](https://youtu.be/XaNKst8ODEQ)
+- [How To Perform A Pearson Correlation Test In R](https://youtu.be/2J_ZlxLeuQU)
