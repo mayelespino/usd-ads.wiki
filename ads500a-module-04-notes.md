@@ -159,14 +159,17 @@
 
 
 ### Hypothesis type 1 and type 2 errors
+
 - [Introduction to Type I and Type II errors | AP Statistics | Khan Academy](https://youtu.be/Hdbbx7DIweQ)
 - [Type 1 and Type 2 errors - Statistics Help](https://youtu.be/edzQQFNzFjM)
 
+### Confidence interval theory + Calculation of confidence intervals
 
-### Confidence interval theory
-
-
-### Calculation of confidence intervals
-
+- [Confidence intervals and margin of error | AP Statistics | Khan Academy](https://youtu.be/hlM7zdf7zwU)
+- [Understanding Confidence Intervals: Statistics Help](https://youtu.be/tFWsuO9f74o)
+- [Confidence Intervals: Crash Course Statistics #20](https://youtu.be/yDEvXB6ApWc)
+- [Calculating the Confidence interval for a mean using a formula - statistics help](https://youtu.be/s4SRdaTycaw)
+- [How To Find The Z Score, Confidence Interval, and Margin of Error for a Population Mean](https://youtu.be/DT-fPG0Hff8)
 
 ### Correlations and Coefficients of correlation 
+
