@@ -37,6 +37,12 @@
 ## How much data can Excell handle
 - [Excel specifications and limits](https://support.microsoft.com/en-us/office/excel-specifications-and-limits-1672b34d-7043-467e-8e27-269d656771c3)
 
+- [When Should I Use Minitab and When Should I Use Excel?](https://blog.minitab.com/blog/the-statistics-of-science/minitab-and-excel-which-should-i-use-and-when)
+
+# Minitab
+
+- [Access Minitab and Minitab Express through our rental program](https://www.minitab.com/en-us/academic/)
+
 # Tools for statistical analysis of big data
 - [10 Best Data Analytics Tools for Big Data Analysis (2021)](https://www.guru99.com/big-data-analytics-tools.html)
 
