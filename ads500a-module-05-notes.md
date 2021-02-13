@@ -6,10 +6,13 @@
 # Key topics
 
 ## Chi-squared test for homogeneity
+- [Chi-squared Goodness of Fit Test! Extensive video!](https://youtu.be/ZNXso_riZag)
+- [Chi-squared Test for Independence! Extensive video!](https://youtu.be/NTHA9Qa81R8)
 
-### area under chi-squared curve
+## area under chi-squared curve
+- [What is the Chi-Squared distribution? Extensive video!](https://youtu.be/80ffqpZdKiA)
 
-### Poisson distribution
+## Poisson distribution
 
 ## Degrees of freedom and t-distribution for multiple independent samples
 
@@ -29,4 +32,6 @@
 
 ## Pooled confidence intervals
 
----
+# Other Videos
+- [P-value in statistics: Understanding the p-value and what it tells us - Statistics Help](https://youtu.be/eyknGvncKLw)
+- [Categorical Data I: Proportions testing | Z test | Chi Squared test](https://youtu.be/hlwPL1S9wHg)
