@@ -38,3 +38,4 @@
 - [P-value in statistics: Understanding the p-value and what it tells us - Statistics Help](https://youtu.be/eyknGvncKLw)
 - [Categorical Data I: Proportions testing | Z test | Chi Squared test](https://youtu.be/hlwPL1S9wHg)
 - [How to perform a Chi-Square test for Independence in R](https://youtu.be/i-pRb7dNakE)
+- [Statistical Tests: Choosing which statistical test to use](https://youtu.be/rulIUAN0U3w)
