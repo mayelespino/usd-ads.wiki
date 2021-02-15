@@ -2,9 +2,21 @@
 
 Please find on the right hand side menu, titled "Pages", a list of my notes. >--->
 
+---
+# Videos about Data Science
+- [How to choose between software engineering and data science | 5 Key Considerations](https://youtu.be/JUkSeqe1eYQ)
+- [The trouble with Facebook and what it has in common with scientific publishing](https://youtu.be/oDne7CBXRn0) 
+- [What REALLY is Data Science? Told by a Data Scientist](https://youtu.be/xC-c7E5PK0Y) <- I agree!
+- [Data Science In 5 Minutes | Data Science For Beginners | What Is Data Science? | Simplilearn](https://youtu.be/X3paOmcrTjQ)
+
+# General videos
+- [How to Learn Faster: The Feynman Technique](https://youtu.be/6QUjy0B3lEw)
+- [The trouble with Facebook and what it has in common with scientific publishing](https://youtu.be/oDne7CBXRn0)
+- https://scimeter.org
+---
 # USDADS500A
 
-## Some great "big picture" tutorials
+# Some great "big picture" tutorials
 - [Teach me STATISTICS in half an hour!](https://youtu.be/kyjlxsLW1Is)
 - [Mathematical Thinking: Crash Course Statistics #2](https://youtu.be/tN9Xl1AcSv8)
 - [How Not to Be Wrong: The Power of Mathematical Thinking - with Jordan Ellenberg](https://youtu.be/kZTKuMBJP7Y)
