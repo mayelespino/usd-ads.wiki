@@ -17,6 +17,7 @@
 ## Degrees of freedom and t-distribution for multiple independent samples
 
 ## Contingency tables: creation, interpretation, and calculation 
+- [Contingency table chi-square test | Probability and Statistics | Khan Academy](https://youtu.be/hpWdDmgsIRE)
 
 ## Hypothesis testing of differences between two populations
 
