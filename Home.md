@@ -27,12 +27,14 @@ Please find on the right hand side menu, titled "Pages", a list of my notes. >--
 - [[Module04 | ads500a-module-04-notes ]]
 - [[Module05 | ads500a-module-05-notes ]]
 
-## R Tutorials
+## Other related videos
 - [R Studio Tutorial](http://web.cs.ucla.edu/~gulzar/rstudio/basic-tutorial.html)
+- [Statistical Tests: Choosing which statistical test to use](https://youtu.be/rulIUAN0U3w)
 
-## Other
+## Other related pages in this wiki
 - [[Tools and other online resources | tools-and-other-resources-online]]
 - [[Ideas for Capstone project | capstone-project-Ideas ]]
+
 
 
 ---
