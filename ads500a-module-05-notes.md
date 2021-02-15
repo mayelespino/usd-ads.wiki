@@ -18,6 +18,7 @@
 
 ## Contingency tables: creation, interpretation, and calculation 
 - [Contingency table chi-square test | Probability and Statistics | Khan Academy](https://youtu.be/hpWdDmgsIRE)
+- [Chi Square Test - with contingency table](https://youtu.be/misMgRRV3jQ)
 
 ## Hypothesis testing of differences between two populations
 
