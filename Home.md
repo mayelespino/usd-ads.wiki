@@ -13,6 +13,7 @@ Please find on the right hand side menu, titled "Pages", a list of my notes. >--
 - [[Module02 | ads500a-module-02-notes ]]
 - [[Module03 | ads500a-module-03-notes ]]
 - [[Module04 | ads500a-module-04-notes ]]
+- [[Module05 | ads500a-module-05-notes ]]
 
 ## R Tutorials
 - [R Studio Tutorial](http://web.cs.ucla.edu/~gulzar/rstudio/basic-tutorial.html)
