@@ -35,8 +35,4 @@ Please find on the right hand side menu, titled "Pages", a list of my notes. >--
 - [[Ideas for Capstone project | capstone-project-Ideas ]]
 
 
-
-
-Cheers,
-
---Mayel ><>
+---
