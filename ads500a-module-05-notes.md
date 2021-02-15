@@ -6,10 +6,13 @@
 # Key topics
 
 ## Chi-squared test for homogeneity
+
 - [Chi-squared Goodness of Fit Test! Extensive video!](https://youtu.be/ZNXso_riZag)
 - [Chi-squared Test for Independence! Extensive video!](https://youtu.be/NTHA9Qa81R8)
+- [Chi-Square Tests: Crash Course Statistics #29](https://youtu.be/7_cs1YlZoug)
 
 ## area under chi-squared curve
+
 - [What is the Chi-Squared distribution? Extensive video!](https://youtu.be/80ffqpZdKiA)
 
 ## Poisson distribution
@@ -39,3 +42,4 @@
 - [Categorical Data I: Proportions testing | Z test | Chi Squared test](https://youtu.be/hlwPL1S9wHg)
 - [How to perform a Chi-Square test for Independence in R](https://youtu.be/i-pRb7dNakE)
 - [Statistical Tests: Choosing which statistical test to use](https://youtu.be/rulIUAN0U3w)
+- [Anova T test Chi square When to use what|Understanding details about the hypothesis testing](https://youtu.be/E0eFZzI9Epo)
