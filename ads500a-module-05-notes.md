@@ -24,6 +24,9 @@
 - [Chi Square Test - with contingency table](https://youtu.be/misMgRRV3jQ)
 
 ## Hypothesis testing of differences between two populations
+- [Statistics 101: Two Populations, t-test with Hypothesis](https://youtu.be/oJjkjkY6mmA)
+- [Statistics 101: Two Populations, Matched Sample t-test](https://youtu.be/S-BmFzUTDxQ)
+
 
 ## Determination of p-value using F distribution
 
@@ -43,3 +46,9 @@
 - [How to perform a Chi-Square test for Independence in R](https://youtu.be/i-pRb7dNakE)
 - [Statistical Tests: Choosing which statistical test to use](https://youtu.be/rulIUAN0U3w)
 - [Anova T test Chi square When to use what|Understanding details about the hypothesis testing](https://youtu.be/E0eFZzI9Epo)
+- [Statistics 101: Two Populations, z-test with Hypothesis](https://youtu.be/5NcMFlrnYp8)
+
+# RStudio
+- [two sample t-test in R Studio](https://youtu.be/MYHmreq6JQw)
+- [Two-Sample t Test in R (Independent Groups) with Example | R Tutorial 4.2 | MarinStatsLectures](https://youtu.be/RlhnNbPZC0A)
+
