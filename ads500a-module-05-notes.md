@@ -29,16 +29,22 @@
 
 
 ## Determination of p-value using F distribution
+- [Using the F-Distribution Tables in Statistics](https://youtu.be/JBXkKOPZDsc)
+- [Finding the P-value in One-Way ANOVA](https://youtu.be/XdZ7BRqznSA)
 
 ## Application of Dunnett's VS Tukey's method
 
 ## Determination of p-value from test statistic
-
+- [Using a table to estimate P-value from t statistic | AP Statistics | Khan Academy](https://youtu.be/z-HSsVARNnk)
+- [Finding P-value from Test Statistic (t-distribution)](https://youtu.be/yE9nkIa0BdE)
+= [How to calculate a p-value from a t distribution in r](https://youtu.be/med96J5zKPk)
 ## Use of tables A-3, A-9 and A-11
 
 ## Simultaneous confidence levels
+- [Confidence interval of difference of means | Probability and Statistics | Khan Academy](https://youtu.be/hxZ6uooEJOk)
 
 ## Pooled confidence intervals
+
 
 # Other Videos
 - [P-value in statistics: Understanding the p-value and what it tells us - Statistics Help](https://youtu.be/eyknGvncKLw)
@@ -51,4 +57,6 @@
 # RStudio
 - [two sample t-test in R Studio](https://youtu.be/MYHmreq6JQw)
 - [Two-Sample t Test in R (Independent Groups) with Example | R Tutorial 4.2 | MarinStatsLectures](https://youtu.be/RlhnNbPZC0A)
+- [Calculating Power in R](https://youtu.be/7xghHcmQC50)
+- [Intro to Power in R](https://youtu.be/ZEFSUm6JNQ0)
 
