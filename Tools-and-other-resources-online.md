@@ -1,16 +1,9 @@
-# Great online statistics calculator
+# Online statistics calculator
 
 - http://statisticshelper.com/category/calculators
-
-## For example this is the binomial probability calculator
-
 - http://statisticshelper.com/binomial-probability-calculator#answer
-
-# A online calculators
-
 - https://www.calculatorsoup.com/calculators/discretemathematics/combinations.php
 - https://mathcracker.com/normal-probability-calculator-sampling-distributions
-
 
 # Statistics Tutorials
 
@@ -52,3 +45,6 @@
 
 # online books
 - [scholar.google.com](https://scholar.google.com/)
+
+# Other books
+- [Introduction to Statistics, Think & Do Version 4.1](https://cosmosweb.champlain.edu/people/stevens/StevensStats.html)
