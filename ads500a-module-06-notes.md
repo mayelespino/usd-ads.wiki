@@ -17,3 +17,9 @@
 ## Regression model functions
 
 ## Predictors 
+
+---
+# Other videos
+- [What is Multicollinearity? Extensive video + simulation!](https://youtu.be/Cba9LJ9lS8s)
+- [StatQuest: Principal Component Analysis (PCA), Step-by-Step](https://youtu.be/FgakZw6K1QQ)
+- [Principal Component Analysis (PCA)](https://youtu.be/g-Hb26agBFg)
