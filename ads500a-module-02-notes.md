@@ -187,6 +187,13 @@ This is using pre-calculated tables like table A.1 in the appendix of the book
 - Laws of probability
 
 - [Office hours video](https://sandiego.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=8aa58dac-58e3-4622-bdeb-acb60064657c)
+
+---
+# Sample metods
+
+- https://youtu.be/be9e-Q-jC-0
+- https://youtu.be/s6ApdTvgvOs
+
 ---
 # Other good resources
 - http://www.zstatistics.com/videos
