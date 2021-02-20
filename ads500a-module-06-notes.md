@@ -20,6 +20,7 @@
 
 ## Predictors 
 
+- [Linear Regression Using Least Squares Method - Line of Best Fit Equation](https://youtu.be/P8hT5nDai6A)
 ---
 # Other videos
 - [What is Multicollinearity? Extensive video + simulation!](https://youtu.be/Cba9LJ9lS8s)
