@@ -16,15 +16,22 @@
 - [044 Adjusted R squared](https://youtu.be/jSD1sA31Ytc)
 
 ## Residual, regressants, and coefficients
+- [Statistics 101: Linear Regression, Residual Analysis](https://youtu.be/gLENW2AdJWg)
 
 ## sample correlation coefficient
+- [How to Calculate and Interpret a Correlation (Pearson's r)](https://youtu.be/lVOzlHx_15s)
+- [What is COVARIANCE? What is CORRELATION? Detailed video!](https://youtu.be/mG__Wpp9dns) - talks about a sample correlation
 
 ## Regression model error term
+- [Statistics 101: Linear Regression, Understanding Model Error](https://youtu.be/PhMlPvx1aoY)
+- [understand error term](https://youtu.be/WClVoEtYpgM)
 
 ## Regression model functions
+- [The Population Regression Function](https://youtu.be/oFaoCzj3YUY)
 
 ## Predictors 
-
+- [Predictor Variables - Correlation](https://youtu.be/lk2w341K36E)
+- [3.8 Independent Predictors (Risk Factors) Explained](https://youtu.be/6bn7zGiXfUY)
 
 ---
 # Videos on related topics
@@ -34,6 +41,7 @@
   - logit function
   - binary logistic regression
 
+- [How To... Perform Simple Linear Regression by Hand](https://youtu.be/GhrxgbQnEEU)
 - polinomial regression
 - statistical intervals and test procedures
 - [What is Multicollinearity? Extensive video + simulation!](https://youtu.be/Cba9LJ9lS8s)
