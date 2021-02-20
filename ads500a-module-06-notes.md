@@ -28,10 +28,11 @@
 
 ---
 # Videos on related topics
-- logistic regression
-- dichotomous response variable
-- logit function -[Advanced Regression - Non-linear relationships & Logarithms](https://youtu.be/cJpWQkoe4BA)
-- binary logistic regression
+-[Advanced Regression - Non-linear relationships & Logarithms](https://youtu.be/cJpWQkoe4BA)
+  - logistic regression
+  - dichotomous response variable
+  - logit function
+  - binary logistic regression
 - polinomial regression
 - statistical intervals and test procedures
 - [What is Multicollinearity? Extensive video + simulation!](https://youtu.be/Cba9LJ9lS8s)
