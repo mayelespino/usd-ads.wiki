@@ -43,7 +43,11 @@
 
 - [How To... Perform Simple Linear Regression by Hand](https://youtu.be/GhrxgbQnEEU)
 - polinomial regression
+  - [Polynomial regression](https://youtu.be/QptI-vDle8Y)
+  - [POLYNOMIAL REGRESSION](https://youtu.be/Qnt2vBRW8Io)
+
 - statistical intervals and test procedures
+
 - [What is Multicollinearity? Extensive video + simulation!](https://youtu.be/Cba9LJ9lS8s)
 - [StatQuest: Principal Component Analysis (PCA), Step-by-Step](https://youtu.be/FgakZw6K1QQ)
 - [Principal Component Analysis (PCA)](https://youtu.be/g-Hb26agBFg)
