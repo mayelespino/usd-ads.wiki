@@ -64,3 +64,6 @@
 ----
 # Notes from book
 - "Fortunately this is prepackaged in most software" - devore, p566
+
+# Other resources
+- [SBN-13: 978-1108422093, ISBN-10: 1108422098, Data-Driven Science and Engineering: Machine Learning, Dynamical Systems, and Control](https://www.amazon.com/Data-Driven-Science-Engineering-Learning-Dynamical-ebook-dp-B07N4BK4CZ/dp/B07N4BK4CZ/ref=mt_other?_encoding=UTF8&me=&qid=) 
