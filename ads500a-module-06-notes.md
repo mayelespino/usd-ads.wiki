@@ -35,25 +35,32 @@
 
 ---
 # Videos on related topics
+
+## Multicollinearity
+- [What is Multicollinearity? Extensive video + simulation!](https://youtu.be/Cba9LJ9lS8s)
+- [Understanding and Identifying Multicollinearity in Regression using SPSS](https://youtu.be/pZsOn6wnGSo)
+- [Multicollinearity with R](https://youtu.be/I4z3yjoEADY)
+- [What is Multicollinearity? Extensive video + simulation!](https://youtu.be/Cba9LJ9lS8s)
+- [StatQuest: Principal Component Analysis (PCA), Step-by-Step](https://youtu.be/FgakZw6K1QQ)
+
+## Regressions
 - [Advanced Regression - Non-linear relationships & Logarithms](https://youtu.be/cJpWQkoe4BA)
   - logistic regression
   - dichotomous response variable
   - logit function
   - binary logistic regression
-
 - [How To... Perform Simple Linear Regression by Hand](https://youtu.be/GhrxgbQnEEU)
 - polinomial regression
   - [Polynomial regression](https://youtu.be/QptI-vDle8Y)
   - [POLYNOMIAL REGRESSION](https://youtu.be/Qnt2vBRW8Io)
-
-- statistical intervals and test procedures
-
-- [What is Multicollinearity? Extensive video + simulation!](https://youtu.be/Cba9LJ9lS8s)
-- [StatQuest: Principal Component Analysis (PCA), Step-by-Step](https://youtu.be/FgakZw6K1QQ)
-- [Principal Component Analysis (PCA)](https://youtu.be/g-Hb26agBFg)
 - [What is Regression? | SSE, SSR, SST | R-squared | Errors (ε vs. e)](https://youtu.be/aq8VU5KLmkY)
 - [Statistics 101: Linear Regression, Outliers and Influential Observations](https://youtu.be/fJSXS4oVf88)
 - [Regression assumptions explained!](https://youtu.be/0MFpOQRY0rw)
+
+- statistical intervals and test procedures
+## PCA
+- [Principal Component Analysis (PCA)](https://youtu.be/g-Hb26agBFg)
+- [Principal Component Analysis (PCA)](https://youtu.be/fkf4IBRSeEc)
 ----
 # Notes from book
 - "Fortunately this is prepackaged in most software" - devore, p566
