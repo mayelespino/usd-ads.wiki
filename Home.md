@@ -31,6 +31,10 @@ Please find on the right hand side menu, titled "Pages", a list of my notes. >--
 - [R Studio Tutorial](http://web.cs.ucla.edu/~gulzar/rstudio/basic-tutorial.html)
 - [Statistical Tests: Choosing which statistical test to use](https://youtu.be/rulIUAN0U3w)
 
+## Great overview video playlists
+- [Statistics Review](https://youtube.com/playlist?list=PLM2eE_hI4gSDshnKbPiPBLt-P5ytHSocO)
+- [From Data to Decisions](https://youtube.com/playlist?list=PLM2eE_hI4gSDnF-mEa9mrIYx7GCLQVN89)
+
 ## Other related pages in this wiki
 - [[Tools and other online resources | tools-and-other-resources-online]]
 - [[Ideas for Capstone project | capstone-project-Ideas ]]
