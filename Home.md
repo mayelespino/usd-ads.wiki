@@ -38,6 +38,7 @@ Please find on the right hand side menu, titled "Pages", a list of my notes. >--
 ## Other related pages in this wiki
 - [[Tools and other online resources | tools-and-other-resources-online]]
 - [[Ideas for Capstone project | capstone-project-Ideas ]]
+- [web page that goes with the statistics review](http://www.lithoguru.com/scientist/statistics/review.html)
 
 
 
