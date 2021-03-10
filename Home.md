@@ -44,4 +44,7 @@ Please find on the right hand side menu, titled "Pages", a list of my notes. >--
 ---
 
 # USDADS500B - Data Science Programming
+## Notes
+- [[Module01 | ads500b-module-01-notes ]]
+- [[Module02 | ads500b-module-02-notes ]]
 
