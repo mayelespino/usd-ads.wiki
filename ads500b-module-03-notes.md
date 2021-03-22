@@ -5,19 +5,21 @@
 - [What does pandas describe() percentiles values tell about our data?
 ](https://datascience.stackexchange.com/questions/52613/what-does-pandas-describe-percentiles-values-tell-about-our-data)
 
-# On using Jupyter
+# On Jupyter
 - [jupyter notebook display two pandas tables side by side](https://stackoverflow.com/questions/38783027/jupyter-notebook-display-two-pandas-tables-side-by-side)
 
-# Installing Jupiter Notebook on server
+## Installing Jupiter Notebook on server
 - [How to Install Jupyter Notebook on Ubuntu](https://linuxhint.com/install-jupyter-notebook-ubuntu/)
 - [How to Add R to Jupyter Notebook](https://datatofish.com/r-jupyter-notebook/)
 - [Using R language with Anaconda](https://docs.anaconda.com/anaconda/user-guide/tasks/using-r-language/)
 
-# Installing Jupiter Lab on mac
+## Installing Jupiter Lab on mac
 - [Installing the Jupyter Software](https://jupyter.org/install)
 
 # Installing Azure Data Studio
 - [Download and install Azure Data Studio](https://docs.microsoft.com/en-us/sql/azure-data-studio/download-azure-data-studio?view=sql-server-ver15)
 
+# Seaborn
+- [seaborn: statistical data visualization](https://seaborn.pydata.org)
 
 
