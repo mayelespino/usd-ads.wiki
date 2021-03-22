@@ -14,14 +14,14 @@ Please find on the right hand side menu, titled "Pages", a list of my notes. >--
 - [The trouble with Facebook and what it has in common with scientific publishing](https://youtu.be/oDne7CBXRn0)
 - https://scimeter.org
 
-# Research articles resources
+# Research articles
 - [get more citations for all of the outputs of your academic research ](https://figshare.com)
 - [Google Scholar](https://scholar.google.com/schhp?hl=en)
 
 ---
 # USDADS500A
 
-# Some great "big picture" tutorials
+## Some great "big picture" tutorials
 - [Teach me STATISTICS in half an hour!](https://youtu.be/kyjlxsLW1Is)
 - [Mathematical Thinking: Crash Course Statistics #2](https://youtu.be/tN9Xl1AcSv8)
 - [How Not to Be Wrong: The Power of Mathematical Thinking - with Jordan Ellenberg](https://youtu.be/kZTKuMBJP7Y)
@@ -41,11 +41,6 @@ Please find on the right hand side menu, titled "Pages", a list of my notes. >--
 - [Statistics Review](https://youtube.com/playlist?list=PLM2eE_hI4gSDshnKbPiPBLt-P5ytHSocO)
 - [From Data to Decisions](https://youtube.com/playlist?list=PLM2eE_hI4gSDnF-mEa9mrIYx7GCLQVN89)
 
-## Other related pages in this wiki
-- [[Tools and other online resources | tools-and-other-resources-online]]
-- [[Ideas for Capstone project | capstone-project-Ideas ]]
-- [web page that goes with the statistics review](http://www.lithoguru.com/scientist/statistics/review.html)
-
 ---
 
 # USDADS500B - Data Science Programming
@@ -54,3 +49,8 @@ Please find on the right hand side menu, titled "Pages", a list of my notes. >--
 - [[Module02 | ads500b-module-02-notes ]]
 - [[Module03 | ads500b-module-03-notes ]]
 
+---
+# Other 
+- [[Tools and other online resources | tools-and-other-resources-online]]
+- [[Ideas for Capstone project | capstone-project-Ideas ]]
+- [web page that goes with the statistics review](http://www.lithoguru.com/scientist/statistics/review.html)
