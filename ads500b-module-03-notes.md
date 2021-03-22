@@ -24,3 +24,7 @@
 
 # IPython
 - [IPython, wikipedia](https://en.wikipedia.org/wiki/IPython)
+
+# Color blind friendly pallet
+- [Two Simple Steps to Create Colorblind-Friendly Data Visualizations](https://towardsdatascience.com/two-simple-steps-to-create-colorblind-friendly-data-visualizations-2ed781a167ec)
+- [STYLING GRAPHS IN MATPLOTLIB](https://python-tricks.com/styling-graphs-in-matplotlib/)
