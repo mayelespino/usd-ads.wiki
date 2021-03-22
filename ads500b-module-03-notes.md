@@ -1,5 +1,6 @@
-# Interesting module relevant pages
+# On Pandas
 - [Pandas Tricks for Imputing Missing Data](https://towardsdatascience.com/pandas-tricks-for-imputing-missing-data-63da3d14c0d6)
+- [pandas.DataFrame.dropna](https://pandas.pydata.org/pandas-docs/version/0.23.4/generated/pandas.DataFrame.dropna.html)
 
 # Installing Jupiter Notebook on server
 - [How to Install Jupyter Notebook on Ubuntu](https://linuxhint.com/install-jupyter-notebook-ubuntu/)
