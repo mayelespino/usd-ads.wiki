@@ -1,0 +1,15 @@
+# Interesting module relevant pages
+- [Pandas Tricks for Imputing Missing Data](https://towardsdatascience.com/pandas-tricks-for-imputing-missing-data-63da3d14c0d6)
+
+# Installing Jupiter Notebook on server
+- [How to Install Jupyter Notebook on Ubuntu](https://linuxhint.com/install-jupyter-notebook-ubuntu/)
+- [Using R language with Anaconda](https://docs.anaconda.com/anaconda/user-guide/tasks/using-r-language/)
+
+# Installing Jupiter Lab on mac
+- [Installing the Jupyter Software](https://jupyter.org/install)
+
+# Installing Azure Data Studio
+- [Download and install Azure Data Studio](https://docs.microsoft.com/en-us/sql/azure-data-studio/download-azure-data-studio?view=sql-server-ver15)
+
+
+
