@@ -22,4 +22,5 @@
 # Seaborn
 - [seaborn: statistical data visualization](https://seaborn.pydata.org)
 
-
+# IPython
+- [IPython, wikipedia](https://en.wikipedia.org/wiki/IPython)
