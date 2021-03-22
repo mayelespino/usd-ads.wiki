@@ -9,10 +9,11 @@ Please find on the right hand side menu, titled "Pages", a list of my notes. >--
 - [What REALLY is Data Science? Told by a Data Scientist](https://youtu.be/xC-c7E5PK0Y) <- I agree!
 - [Data Science In 5 Minutes | Data Science For Beginners | What Is Data Science? | Simplilearn](https://youtu.be/X3paOmcrTjQ)
 
-# General videos
+# Videos on miscellaneous topics
 - [How to Learn Faster: The Feynman Technique](https://youtu.be/6QUjy0B3lEw)
 - [The trouble with Facebook and what it has in common with scientific publishing](https://youtu.be/oDne7CBXRn0)
 - https://scimeter.org
+
 ---
 # USDADS500A
 
@@ -47,4 +48,5 @@ Please find on the right hand side menu, titled "Pages", a list of my notes. >--
 ## Notes
 - [[Module01 | ads500b-module-01-notes ]]
 - [[Module02 | ads500b-module-02-notes ]]
+- [[Module03 | ads500b-module-03-notes ]]
 
