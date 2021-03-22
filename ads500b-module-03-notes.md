@@ -2,6 +2,9 @@
 - [Pandas Tricks for Imputing Missing Data](https://towardsdatascience.com/pandas-tricks-for-imputing-missing-data-63da3d14c0d6)
 - [pandas.DataFrame.dropna](https://pandas.pydata.org/pandas-docs/version/0.23.4/generated/pandas.DataFrame.dropna.html) - how, thresh
 
+# On using Jupyter
+-[upyter notebook display two pandas tables side by side](https://stackoverflow.com/questions/38783027/jupyter-notebook-display-two-pandas-tables-side-by-side)
+
 # Installing Jupiter Notebook on server
 - [How to Install Jupyter Notebook on Ubuntu](https://linuxhint.com/install-jupyter-notebook-ubuntu/)
 - [How to Add R to Jupyter Notebook](https://datatofish.com/r-jupyter-notebook/)
