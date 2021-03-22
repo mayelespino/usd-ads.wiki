@@ -14,6 +14,10 @@ Please find on the right hand side menu, titled "Pages", a list of my notes. >--
 - [The trouble with Facebook and what it has in common with scientific publishing](https://youtu.be/oDne7CBXRn0)
 - https://scimeter.org
 
+# Research articles resources
+- [get more citations for all of the outputs of your academic research ](https://figshare.com)
+- [Google Scholar](https://scholar.google.com/schhp?hl=en)
+
 ---
 # USDADS500A
 
