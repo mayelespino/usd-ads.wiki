@@ -3,6 +3,7 @@
 
 # Installing Jupiter Notebook on server
 - [How to Install Jupyter Notebook on Ubuntu](https://linuxhint.com/install-jupyter-notebook-ubuntu/)
+- [How to Add R to Jupyter Notebook](https://datatofish.com/r-jupyter-notebook/)
 - [Using R language with Anaconda](https://docs.anaconda.com/anaconda/user-guide/tasks/using-r-language/)
 
 # Installing Jupiter Lab on mac
