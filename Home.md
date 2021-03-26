@@ -48,6 +48,7 @@ Please find on the right hand side menu, titled "Pages", a list of my notes. >--
 - [[Module01 | ads500b-module-01-notes ]]
 - [[Module02 | ads500b-module-02-notes ]]
 - [[Module03 | ads500b-module-03-notes ]]
+- [[Module04 | ads500b-module-04-notes ]]
 
 ---
 # Other 
