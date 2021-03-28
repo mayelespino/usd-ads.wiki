@@ -20,3 +20,4 @@ data<-as.data.frame(fread("drug_info.tsv"))
 - [C-style Formatting](https://www.gastonsanchez.com/r4strings/c-style-formatting.html)
 
 - [ggplot2 density plot : Quick start guide - R software and data visualization](http://www.sthda.com/english/wiki/ggplot2-density-plot-quick-start-guide-r-software-and-data-visualization)
+- [Colors (ggplot2)](http://www.cookbook-r.com/Graphs/Colors_(ggplot2)/#a-colorblind-friendly-palette)
