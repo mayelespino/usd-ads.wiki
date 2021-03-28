@@ -15,3 +15,5 @@ require(data.table)
 
 data<-as.data.frame(fread("drug_info.tsv"))
 ```
+
+- [Loop over data frame rows, datacamp](https://campus.datacamp.com/courses/intermediate-r-for-finance/loops-3?ex=10) This is really nice, it has a sandbox online to try out the code.
