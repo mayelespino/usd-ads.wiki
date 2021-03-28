@@ -6,4 +6,5 @@
 # R Tutorials
 - [A Crash Course in the R Programming Language](https://billpetti.github.io/Crash_course_in_R/)
 - [Tutorials for learning R](https://www.r-bloggers.com/2015/12/how-to-learn-r-2/)
--[4 data wrangling tasks in R for advanced beginners](https://www.computerworld.com/article/2486425/business-intelligence-4-data-wrangling-tasks-in-r-for-advanced-beginners.html?page=2)
+- [4 data wrangling tasks in R for advanced beginners](https://www.computerworld.com/article/2486425/business-intelligence-4-data-wrangling-tasks-in-r-for-advanced-beginners.html?page=2)
+- [Examine a Data Frame in R with 7 Basic Functions](https://rveryday.wordpress.com/2016/11/29/examine-a-data-frame-in-r-with-7-basic-functions/)
