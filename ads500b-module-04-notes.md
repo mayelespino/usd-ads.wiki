@@ -23,7 +23,10 @@ data<-as.data.frame(fread("drug_info.tsv"))
 - [Colors (ggplot2)](http://www.cookbook-r.com/Graphs/Colors_(ggplot2)/#a-colorblind-friendly-palette)
 - [Plotnine: Grammar of Graphics for Pytho](https://datascienceworkshops.com/blog/plotnine-grammar-of-graphics-for-python/)
 - [Density Plot](https://datavizcatalogue.com/methods/density_plot.html)
+- [Histograms and Density Plots](https://www.statmethods.net/graphs/density.html)
+
 ## Same error I am getting, but no answer
+
 - https://github.com/jupyter/notebook/issues/5472
 - https://stackoverflow.com/questions/60794464/r-plots-not-showing-any-labels
 - https://stackoverflow.com/questions/61938985/plot-labels-are-displayed-as-hexadecimal-ascii-codes-in-r-jupyter-notebook-on-li
