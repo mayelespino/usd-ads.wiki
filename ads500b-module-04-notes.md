@@ -8,3 +8,10 @@
 - [Tutorials for learning R](https://www.r-bloggers.com/2015/12/how-to-learn-r-2/)
 - [4 data wrangling tasks in R for advanced beginners](https://www.computerworld.com/article/2486425/business-intelligence-4-data-wrangling-tasks-in-r-for-advanced-beginners.html?page=2)
 - [Examine a Data Frame in R with 7 Basic Functions](https://rveryday.wordpress.com/2016/11/29/examine-a-data-frame-in-r-with-7-basic-functions/)
+
+- [How to import a .tsv file](https://stackoverflow.com/questions/33322248/how-to-import-a-tsv-file)
+```code
+require(data.table)
+
+data<-as.data.frame(fread("drug_info.tsv"))
+```
