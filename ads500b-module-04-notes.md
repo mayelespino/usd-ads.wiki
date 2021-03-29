@@ -34,3 +34,7 @@ data<-as.data.frame(fread("drug_info.tsv"))
 - https://stackoverflow.com/questions/61938985/plot-labels-are-displayed-as-hexadecimal-ascii-codes-in-r-jupyter-notebook-on-li
 ### did not work:
 - https://stackoverflow.com/questions/47451487/error-with-text-in-plot-jupyter-r
+
+
+## clustering function in R
+- [K-Means Clustering in R: Algorithm and Practical Examples](https://www.datanovia.com/en/lessons/k-means-clustering-in-r-algorith-and-practical-examples/)
