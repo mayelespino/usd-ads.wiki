@@ -19,6 +19,8 @@ data<-as.data.frame(fread("drug_info.tsv"))
 - [Loop over data frame rows, datacamp](https://campus.datacamp.com/courses/intermediate-r-for-finance/loops-3?ex=10) This is really nice, it has a sandbox online to try out the code.
 - [C-style Formatting](https://www.gastonsanchez.com/r4strings/c-style-formatting.html)
 
+- [types of clustering](https://www.datacamp.com/community/tutorials/k-means-clustering-r)
+
 - [ggplot2 density plot : Quick start guide - R software and data visualization](http://www.sthda.com/english/wiki/ggplot2-density-plot-quick-start-guide-r-software-and-data-visualization)
 - [Colors (ggplot2)](http://www.cookbook-r.com/Graphs/Colors_(ggplot2)/#a-colorblind-friendly-palette)
 - [Plotnine: Grammar of Graphics for Pytho](https://datascienceworkshops.com/blog/plotnine-grammar-of-graphics-for-python/)
