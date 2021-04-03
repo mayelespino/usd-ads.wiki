@@ -10,6 +10,8 @@ Testing the graphs
 
 https://jakevdp.github.io/mpl_tutorial/tutorial_pages/tut1.html
 
+https://sites.harding.edu/fmccown/r/
 
 To PDF
 https://nbconvert.readthedocs.io/en/latest/install.html#installing-tex
+
