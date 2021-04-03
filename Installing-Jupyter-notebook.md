@@ -6,3 +6,10 @@ https://datatofish.com/r-jupyter-notebook/
 
 https://anaconda.org/anaconda/nbconvert
 
+Testing the graphs
+
+https://jakevdp.github.io/mpl_tutorial/tutorial_pages/tut1.html
+
+
+To PDF
+https://nbconvert.readthedocs.io/en/latest/install.html#installing-tex
