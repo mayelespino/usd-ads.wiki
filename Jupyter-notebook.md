@@ -1,17 +1,19 @@
 
-
+# Installing
 https://linuxize.com/post/how-to-install-anaconda-on-debian-10/
 
 https://datatofish.com/r-jupyter-notebook/
 
 https://anaconda.org/anaconda/nbconvert
 
-Testing the graphs
+# Testing the graphs
 
 https://jakevdp.github.io/mpl_tutorial/tutorial_pages/tut1.html
 
 https://sites.harding.edu/fmccown/r/
 
-To PDF
+# To PDF
 https://nbconvert.readthedocs.io/en/latest/install.html#installing-tex
 
+# Jupyter widgets
+- [Jupyter widgets](https://ipywidgets.readthedocs.io/en/latest/index.html)
