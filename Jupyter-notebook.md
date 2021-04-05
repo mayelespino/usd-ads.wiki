@@ -20,3 +20,6 @@ https://nbconvert.readthedocs.io/en/latest/install.html#installing-tex
 
 # DeepNote - Jupyter on the cloud
 - [DeepNote Education](https://deepnote.com/education)
+
+# Accessing MySQL
+https://gist.github.com/oinume/fd7488107a5c0cd65a2664e66bdc7930
