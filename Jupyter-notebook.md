@@ -17,3 +17,6 @@ https://nbconvert.readthedocs.io/en/latest/install.html#installing-tex
 
 # Jupyter widgets
 - [Jupyter widgets](https://ipywidgets.readthedocs.io/en/latest/index.html)
+
+# DeepNote - Jupyter on the cloud
+- [DeepNote Education](https://deepnote.com/education)
