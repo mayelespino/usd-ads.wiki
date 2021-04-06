@@ -23,3 +23,8 @@ https://nbconvert.readthedocs.io/en/latest/install.html#installing-tex
 
 # Accessing MySQL
 https://gist.github.com/oinume/fd7488107a5c0cd65a2664e66bdc7930
+
+# jupyter - mysql kernel
+https://github.com/Hourout/mysql_kernel
+
+
