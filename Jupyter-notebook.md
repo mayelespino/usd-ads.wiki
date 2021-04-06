@@ -31,4 +31,5 @@ https://www.geeksforgeeks.org/mysqldb-connection-python/
 
 # using mysql in Jupiter notebook
 - https://stackoverflow.com/questions/50973191/connect-to-mysql-db-from-jupyter-notebook
+- https://anaconda.org/anaconda/pymysql
 
