@@ -27,4 +27,4 @@ https://gist.github.com/oinume/fd7488107a5c0cd65a2664e66bdc7930
 # jupyter - mysql kernel
 https://github.com/Hourout/mysql_kernel
 
-
+https://www.geeksforgeeks.org/mysqldb-connection-python/
