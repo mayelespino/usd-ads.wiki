@@ -28,3 +28,7 @@ https://gist.github.com/oinume/fd7488107a5c0cd65a2664e66bdc7930
 https://github.com/Hourout/mysql_kernel
 
 https://www.geeksforgeeks.org/mysqldb-connection-python/
+
+# using mysql in Jupiter notebook
+- https://stackoverflow.com/questions/50973191/connect-to-mysql-db-from-jupyter-notebook
+
