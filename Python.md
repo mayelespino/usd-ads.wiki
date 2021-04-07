@@ -2,3 +2,4 @@
 
 - https://www.dataforeverybody.com/seaborn-legend-change-location-size/
 - https://seaborn.pydata.org/tutorial/regression.html
+- https://www.geeksforgeeks.org/how-to-change-seaborn-legends-font-size-location-and-color/
