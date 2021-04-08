@@ -4,4 +4,4 @@
 - https://seaborn.pydata.org/tutorial/regression.html
 - https://www.geeksforgeeks.org/how-to-change-seaborn-legends-font-size-location-and-color/
 - https://stackabuse.com/seaborn-box-plot-tutorial-and-examples/
-
+- https://seaborn.pydata.org/tutorial/distributions.html
