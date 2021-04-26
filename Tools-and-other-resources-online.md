@@ -48,3 +48,7 @@
 
 # Other books
 - [Introduction to Statistics, Think & Do Version 4.1](https://cosmosweb.champlain.edu/people/stevens/StevensStats.html)
+
+
+# Markdown greek letters, for datascience
+- [Learn How to Write Markdown & LaTeX in The Jupyter Notebook](https://towardsdatascience.com/write-markdown-latex-in-the-jupyter-notebook-10985edb91fd)
